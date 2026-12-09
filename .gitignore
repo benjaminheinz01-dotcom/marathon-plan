@@ -1,0 +1,5 @@
+# GEHEIM – niemals ins Repo: API-Schlüssel für intervals.icu
+intervals_key.txt
+# Python-Zwischendateien und Mac-Systemdateien
+__pycache__/
+.DS_Store

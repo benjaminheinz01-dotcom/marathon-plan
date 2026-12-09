@@ -27,3 +27,6 @@ als strukturierte Workouts in **intervals.icu** anlegt. intervals.icu schickt si
 ## Entstehung
 Gebaut von Benjamin Heinz zusammen mit Claude Code (Anthropic), Dezember 2026.
 Der Plan wird wöchentlich anhand der gelaufenen Einheiten automatisch angepasst.
+
+## Lizenz
+[MIT](LICENSE)
